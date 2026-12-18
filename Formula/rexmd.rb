@@ -1,8 +1,8 @@
 class Rexmd < Formula
   desc "Fast Markdown viewer for Rex terminal panes"
   homepage "https://github.com/jesusoterogomez/rexmd"
-  url "https://github.com/jesusoterogomez/rexmd/releases/download/v0.1.0/rexmd-0.1.0-macos.tar.gz"
-  sha256 "225bc791eb0bdd6c919c2f95c1c779e72759cf08bb236371ed2372e306c428fa"
+  url "https://github.com/jesusoterogomez/rexmd/releases/download/v0.1.1/rexmd-0.1.1-macos.tar.gz"
+  sha256 "57fd0bd2bc0795c93d6250f0b6457c6720caafb905494149b1ca016201c0c97e"
   license "MIT"
 
   depends_on macos: :sonoma
